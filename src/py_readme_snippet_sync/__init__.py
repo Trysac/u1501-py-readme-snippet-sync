@@ -1,24 +1,45 @@
-"""
-CLI that keeps the code blocks of a README in sync with marked regions of the source files and fails
-the CI when they drift
+"""Keep the code blocks of a README in sync with marked regions of source files.
+
+A fenced code block of the README names a file and a region; two comments in that file,
+``>>> region <name>`` and ``<<< region <name>``, mark the region. :func:`sync_readme`
+rewrites the blocks and :func:`check_readme` only compares them.
 """
 
 from __future__ import annotations
 
-__all__ = ["__version__", "normalize"]
+from .blocks import SnippetBlock, read_snippet_blocks
+from .core import CheckReport, Drift, SyncReport, check_readme, sync_readme
+from .errors import (
+    DuplicateRegionError,
+    PyReadmeSnippetSyncError,
+    ReadmeParseError,
+    ReadmeReadError,
+    RegionNotFoundError,
+    SourceFileNotFoundError,
+    SourceReadError,
+    UnclosedRegionError,
+)
+from .regions import RegionData, extract_region
 
 __version__ = "0.1.0"
 
-
-def normalize(value: str) -> str:
-    """Return ``value`` trimmed and lower-cased.
-
-    Placeholder API created by the template: replace it with the utility's real behavior.
-
-    Raises:
-        ValueError: if ``value`` is empty or only whitespace.
-    """
-    cleaned = value.strip()
-    if not cleaned:
-        raise ValueError("value must not be empty")
-    return cleaned.lower()
+__all__ = [
+    "CheckReport",
+    "Drift",
+    "DuplicateRegionError",
+    "PyReadmeSnippetSyncError",
+    "ReadmeParseError",
+    "ReadmeReadError",
+    "RegionData",
+    "RegionNotFoundError",
+    "SnippetBlock",
+    "SourceFileNotFoundError",
+    "SourceReadError",
+    "SyncReport",
+    "UnclosedRegionError",
+    "__version__",
+    "check_readme",
+    "extract_region",
+    "read_snippet_blocks",
+    "sync_readme",
+]

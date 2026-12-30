@@ -9,4 +9,6 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- Command `py-readme-snippet-sync` with `sync` and `check`, and the functions `sync_readme` and
+  `check_readme`, to keep the code blocks of a README equal to marked regions of source files.
 - Initial project structure from the factory utility template.

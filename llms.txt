@@ -1,6 +1,6 @@
 # py-readme-snippet-sync
 
-> CLI that keeps the code blocks of a README in sync with marked regions of the source files and fails the CI when they drift Python package `trysac-py-readme-snippet-sync`, import name `py_readme_snippet_sync`, MIT licensed,
+> CLI that keeps the code blocks of a README in sync with marked regions of the source files and fails the CI when they drift. Python package `trysac-py-readme-snippet-sync`, import name `py_readme_snippet_sync`, MIT licensed,
 > Python >= 3.11, no runtime dependencies.
 
 ## Docs

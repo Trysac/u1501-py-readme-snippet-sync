@@ -24,6 +24,7 @@ documentation manifest (`docs-manifest.json`), gitleaks. It stops at the first f
 | `src/py_readme_snippet_sync/` | The package. Public API is whatever `__init__.py` exports in `__all__`. |
 | `tests/` | pytest tests, one file per public module, exercising the public API. |
 | `scripts/check.py` | The single definition of the quality gates. |
+| `examples/` | Source of the code block of the README. |
 | `docs/` | Architecture, decisions (ADRs), testing, security, project record, stack. |
 | `fabrica.json` | Install and check commands used by the factory and CI. |
 | `docs-manifest.json` | Documentation files the docs gate requires. |
