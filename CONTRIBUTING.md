@@ -16,8 +16,8 @@ Thanks for helping improve `trysac-py-readme-snippet-sync`.
 Use [Conventional Commits](https://www.conventionalcommits.org/):
 
 ```text
-feat: add strict mode to normalize
-fix: reject tab-only input
+feat: accept region markers in TeX comments
+fix: keep CRLF line endings on sync
 docs: document error messages
 ```
 

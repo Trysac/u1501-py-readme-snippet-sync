@@ -18,6 +18,9 @@ classifiers = [
 ]
 dependencies = []
 
+[project.scripts]
+py-readme-snippet-sync = "py_readme_snippet_sync.cli:main"
+
 [project.urls]
 Homepage = "https://github.com/Trysac/u1501-py-readme-snippet-sync"
 Source = "https://github.com/Trysac/u1501-py-readme-snippet-sync"
@@ -33,7 +36,7 @@ packages = ["src/py_readme_snippet_sync"]
 
 [tool.hatch.build.targets.sdist]
 # Ship the library, its tests and its docs; never the factory's internal files.
-include = ["src", "tests", "docs", "README.md", "LICENSE", "CHANGELOG.md", "SECURITY.md"]
+include = ["src", "tests", "examples", "docs", "README.md", "LICENSE", "CHANGELOG.md", "SECURITY.md"]
 
 [dependency-groups]
 dev = [
